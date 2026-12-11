@@ -2,14 +2,6 @@
 
 台灣 Audi 單車管理工具，採 ASP.NET Core 8、原生 HTML/CSS/JavaScript、SQLite 與 Windows WinForms Launcher。此版由 V7.8.4 升版至 V8.0，保留 Full／Lite 高壓縮建置，首頁智慧露營改為狀態卡片，移除重複倒數；保留門鎖限時確認與車輛活動診斷；RS 運動座艙採深色煙燻玻璃效果，「設定空調」改為「傳送設定」；保留 30 秒設定期限。兩個空調頁面的正常啟停按鈕嚴格依 ON／OFF 車端回報顯示，設定在執行中鎖定；保留登入、露營與車輛控制服務。
 
-- [V8.0 版號統一](V80-修正說明.md)
-- [V7.8.4 首頁露營狀態簡化](V784-修正說明.md)
-- [V7.8.3 門鎖限時確認](V783-修正說明.md)
-- [V7.8.2 API Explorer Pro 操作與限制](V782-修正說明.md)
-- [完整歷版修正紀錄 CHANGELOG.md](CHANGELOG.md)
-- [安裝檔製作說明](安裝檔製作說明.txt)
-- [桌面啟動器](docs/Desktop-Launcher.md) · [IIS 本機發佈](docs/IIS.md) · [移植對照](docs/PORTING.md)
-- [第三方授權聲明](THIRD_PARTY_NOTICES.md) · [MIT 授權](LICENSE)
 
 ## 本機開發與使用
 
